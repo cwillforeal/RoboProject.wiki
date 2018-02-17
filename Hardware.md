@@ -20,5 +20,4 @@ https://oshpark.com/profiles/arnedirlelwy
 
 
 ## Cape Test
-* sudo i2cdetect -r 2
-        68 and 76 should be shown
+* "sudo i2cdetect -r 2"  -> 68 and 76 should be shown
