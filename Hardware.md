@@ -15,5 +15,5 @@ https://oshpark.com/profiles/arnedirlelwy
 * GPIO49 - P9_23 Accel/Gyro/Mag Interrupt Input
 * EHRPWM1A - P9_14 BENABLE Motor Controller PWM
 * EHRPWM1B - P9_16 AENABLE Motor Controller PWM
-GPIO113 - P9_28 Range Finder Trigger Output
-GPIO112 - P9_30 Range Finder Echo/Response Input
+* GPIO113 - P9_28 Range Finder Trigger Output
+* GPIO112 - P9_30 Range Finder Echo/Response Input
