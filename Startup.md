@@ -1,7 +1,7 @@
-## Commands on Power Up
+# Commands on Power Up
 * echo BB-PWM1 > /sys/devices/platform/bone_capemgr/slots
 
-## Cape Test
+# Cape Test
 ### Sensors
 * "sudo i2cdetect -r 2"  -> 68 and 76 should be shown
 ### Motors
