@@ -1,13 +1,13 @@
 Hardware was designed using CircuitMaker and project files can be found in their cloud.
 
-## CircuitMaker Links
+# CircuitMaker Links
 https://circuitmaker.com/Projects/Details/Andy-Reilly/BuoyBot-Base
 https://circuitmaker.com/Projects/Details/Corey-Williamson-2/Buoy-Bot
 
-## Ordering PCBs
+# Ordering PCBs
 https://oshpark.com/profiles/arnedirlelwy
 
-## Peripherals in Use
+# Peripherals in Use
 * I2C2 - P9_19 SCL and P9_20 SDA Accel/Gyro/Mag and Environment Sensors Comm
 * GPIO - P9_12 Low Battery Input [Active Low]
 * GPIO31 - P9_13 APHASE Motor Controller (Direction Control) Output
