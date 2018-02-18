@@ -18,6 +18,3 @@ https://oshpark.com/profiles/arnedirlelwy
 * GPIO113 - P9_28 Range Finder Trigger Output
 * GPIO112 - P9_30 Range Finder Echo/Response Input
 
-
-## Cape Test
-* "sudo i2cdetect -r 2"  -> 68 and 76 should be shown
