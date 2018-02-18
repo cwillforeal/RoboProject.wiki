@@ -9,5 +9,5 @@
 * "sudo echo 1000 > /sys/class/pwm/pwmchip0/pwm1/period"
 * "sudo echo 1000 > /sys/class/pwm/pwmchip0/pwm0/duty_cycle"
 * "sudo echo 1000 > /sys/class/pwm/pwmchip0/pwm1/duty_cycle"
-* "sudo echo 1000 > /sys/class/pwm/pwmchip0/pwm0/enable"
-* "sudo echo 1000 > /sys/class/pwm/pwmchip0/pwm1/enable"
+* "sudo echo 1 > /sys/class/pwm/pwmchip0/pwm0/enable"
+* "sudo echo 1 > /sys/class/pwm/pwmchip0/pwm1/enable"
